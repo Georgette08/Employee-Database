@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1006,
+    "imageUrl": "faye.jfif",
+    "firstName": "Faye",
+    "lastName": "Malison",
+    "email": "faye.malison@gmail.com",
+    "contactNumber": "767890123",
+    "age": 31,
+    "dob": "05/09/1998",
+    "salary": 58000,
+    "address": "Thailand"
+  },
+  {
+    "id": 1007,
+    "imageUrl": "Freen Sarocha.jfif",
+    "firstName": "Freen",
+    "lastName": "Sarocha",
+    "email": "freen.sarocha@gmail.com",
+    "contactNumber": "778901234",
+    "age": 27,
+    "dob": "19/04/1979",
+    "salary": 150000,
+    "address": "Thailand"
+  },
+  {
+    "id": 1008,
+    "imageUrl": "tk.jfif",
+    "firstName": "TK",
+    "lastName": "Phinyanech",
+    "email": "tk.phinyanech@gmail.com",
+    "contactNumber": "789012345",
+    "age": 22,
+    "dob": "12/12/1995",
+    "salary": 78000,
+    "address": "Thailand"
+  }
+]

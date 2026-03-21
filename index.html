@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Employee Database - Lapu-Lapu City</title>
+</head>
+<body>
+    <div id="app">
+        <header class="header">
+            <div class="header-left">
+                <h1>Employee Database</h1>
+                <p class="header-subtitle">Manage your team in Cebu efficiently</p>
+            </div>
+            <div class="header-stats">
+                <div class="stat-item">
+                    <span class="stat-number" id="totalEmployees">0</span>
+                    <span class="stat-label">Employees</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="avgSalary">0</span>
+                    <span class="stat-label">Avg Salary (₱)</span>
+                </div>
+            </div>
+            <button class="add-btn"><span class="btn-icon">+</span> Add Employee</button>
+        </header>
+
+        <div class="controls-bar">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search employees..."/>
+                <span class="search-icon">🔍</span>
+            </div>
+            <div class="sort-box">
+                <label>Sort by:</label>
+                <select id="sortSelect">
+                    <option value="name">Name (A-Z)</option>
+                    <option value="salary">Salary (Low-High)</option>
+                    <option value="salaryDesc">Salary (High-Low)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="emp-container">
+            <div class="emp-list">
+                <span class="emp-list-title">Employee List</span>
+                <div class="emp-list-items"></div>
+            </div>
+            <div class="emp-detail">
+                <div class="emp-details-title">Employee Information</div>
+                <div class="emp-detail-info">
+                    <div class="empty-state">Select an employee to view details</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal">
+            <form class="emp-form">
+                <h2>Add New Employee</h2>
+                <div>
+                    <input type="text" name="firstName" placeholder="First Name" required/>
+                    <input type="text" name="lastName" placeholder="Last Name" required/>
+                </div>
+                <input type="text" name="imageUrl" placeholder="Image Name (e.g. me.jpg)"/>
+                <input type="email" name="email" placeholder="Email Address" required/>
+                <input type="number" name="salary" placeholder="Salary in ₱" required/>
+                <input type="text" name="address" placeholder="Home Address" required/>
+                <input type="date" name="dob" required/> 
+                
+                <input type="submit" class="emp-form-submit" value="Add Employee"/>
+                <button type="button" class="cancel-btn">Cancel</button>
+            </form>
+        </div>
+
+        <div class="toast-container" id="toastContainer"></div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
